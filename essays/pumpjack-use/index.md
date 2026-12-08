@@ -1,22 +1,4 @@
----
-title: Nuclear Energy
-layout: base
-author: Your Name
-date: 2026-01-01
-header-image: images/rancho-seco.jpg
-header-title: Nuclear Energy
-header-tier: banner
-header-position: center 38%
-thumbnail: images/first-four-bulbs.jpeg
-summary: The first four light bulbs powered by nuclear energy in 1951.
-geo: [43.5197, -112.0469]
-placename: Argonne National Laboratory in Idaho
-medium: 
-object-date: 1951
-collection: 
-tags:
-  - nuclear
-  - civilian
+
 ---
 
 Pumpjacks: The Machines Behind Oil Production
