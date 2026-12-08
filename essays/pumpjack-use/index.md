@@ -1,5 +1,25 @@
 
 ---
+title: "The Use of a Pumpjack"
+layout: base
+author: Brian Booker
+date: 2026-12-08
+header-image: OIP.webp
+header-title: "The Use of a Pumpjack"
+header-subtitle: "The Machines Behind Oil Production"
+header-tier: hero
+header-position: center
+header-opacity: 0.45
+thumbnail: OIP.webp
+summary: "Exploring the history, mechanics, and industrial significance of pumpjacks in petroleum production."
+medium: Industrial machinery
+tags:
+  - oil
+  - petroleum
+  - technology
+  - industrial history
+  - energy
+---
 
 Pumpjacks: The Machines Behind Oil Production
 Introduction
