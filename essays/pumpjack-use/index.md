@@ -1,4 +1,20 @@
 
+**By Brian Booker**
+
+## Introduction
+
+## The History of Pumpjacks
+
+## How Pumpjacks Work
+
+## Energy, Industry, and Society
+
+## Environmental Consequences
+
+## Conclusion
+
+## Bibliography
+
 ---
 title: "The Use of a Pumpjack"
 layout: base
