@@ -1,22 +1,24 @@
 ---
-title: "When the Oil Stops Flowing"
+title: "The Use of a Pumpjack"
 layout: base
 author: Brian Booker
 date: 2026-12-10
 header-image: OIP.webp
-header-title: "When the Oil Stops Flowing"
+header-title: "The Use of a Pumpjack"
+header-subtitle: "The Machines Behind Oil Production"
 header-tier: banner
 header-position: center
 thumbnail: OIP.webp
-summary: "The history and forgotten legacy of pumpjacks."
-medium: 3D-printed model
-object-date: 2026
+summary: "Exploring the history, mechanics, and importance of pumpjacks in the development of the petroleum industry."
+medium: Industrial machinery
 collection: Museum of Energy
 tags:
   - oil
   - petroleum
+  - pumpjacks
+  - technology
+  - industrial history
   - energy
-  - environment
 ---
 
 
