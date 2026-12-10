@@ -24,6 +24,8 @@ tags:
 
 Pumpjacks: The Machines Behind Oil Production
 Introduction
+
+Pumpjacks are easily one the most recognizable pieces of static equipment, within the oil industry dare I say any Industry. Obviously as their namesake states the purpose of them is to pump out and extract oil from the underground, when pressures are no. longer strong enough to surface the oil. Pumpjacks became a key essential in the oil insdustry as they were developed side by side with the growth and use of petroleum production. pumps have helped support, transportation manufacturing, and economic development since the 1850's. They also represent our dependence upon fossil fuels within our society.
 When people think about oil production, they usually picture massive drilling rigs, offshore platforms, or large industrial facilities. However, one of the most recognizable pieces of equipment in the petroleum industry is the pumpjack. These machines can be seen moving up and down across oilfields, sometimes operating for years. Although they might seem simple compared to modern drilling technology, pumpjacks have played an important role in keeping oil production going. Their history also shows how the demand for energy has encouraged technological innovation and changed the relationship between industry, natural resources, and society.
 The History of Pumpjacks
 The development of pumpjacks is closely connected to the growth of the American petroleum industry during the nineteenth century. As oil production expanded, companies needed ways to extract petroleum from wells that could no longer produce enough oil through natural pressure alone.
