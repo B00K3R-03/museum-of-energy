@@ -1,41 +1,25 @@
 
-**By Brian Booker**
-
-## Introduction
-
-## The History of Pumpjacks
-
-## How Pumpjacks Work
-
-## Energy, Industry, and Society
-
-## Environmental Consequences
-
-## Conclusion
-
-## Bibliography
-
 ---
-title: "The Use of a Pumpjack"
+title: "When the Oil Stops Flowing"
 layout: base
 author: Brian Booker
-date: 2026-12-08
+date: 2026-12-10
 header-image: OIP.webp
-header-title: "The Use of a Pumpjack"
-header-subtitle: "The Machines Behind Oil Production"
-header-tier: hero
+header-title: "When the Oil Stops Flowing"
+header-tier: banner
 header-position: center
-header-opacity: 0.45
 thumbnail: OIP.webp
-summary: "Exploring the history, mechanics, and industrial significance of pumpjacks in petroleum production."
-medium: Industrial machinery
+summary: "The history and forgotten legacy of pumpjacks."
+medium: 3D-printed model
+object-date: 2026
+collection: Museum of Energy
 tags:
   - oil
   - petroleum
-  - technology
-  - industrial history
   - energy
+  - environment
 ---
+
 
 Pumpjacks: The Machines Behind Oil Production
 Introduction
