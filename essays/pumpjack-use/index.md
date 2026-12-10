@@ -107,7 +107,14 @@ What I find particularly interesting about abandoned pumpjacks is how they repre
 As society looks for alternative energy resources I think we need to ask what happens to the infrastructure left behind by previous energy systems. The abandoned pumpjack is not only history of petroleum production but responsibility that society has to deal with its consequences.
 
 
-——-
+-—-
+
+![Pumpjack in an oilfield landscape](./IMG_0051.webp)
+
+*Figure 2. Petroleum infrastructure and its
+relationship with the surrounding environment.*
+
+
 
 When the Oil Stops Flowing: The Forgotten Legacy of Abandoned Pumpjacks
 
