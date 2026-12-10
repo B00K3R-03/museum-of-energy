@@ -1,4 +1,3 @@
-
 ---
 title: "When the Oil Stops Flowing"
 layout: base
