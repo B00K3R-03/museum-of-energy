@@ -170,6 +170,25 @@ Personally, I think petroleum companies should be held financially responsible f
 
 My 3D-Printed Object
 
+
+## My 3D-Printed Object
+
+![3D-printed pumpjack model](./IMG_0047.jpeg)
+
+*Figure 3. The 3D-printed pumpjack model.*
+
+![Additional view of the pumpjack](./IMG_0048.jpeg)
+
+*Figure 4. An additional view of the damaged model.*
+
+![Mechanical structure of the pumpjack](./IMG_0049.jpeg)
+
+*Figure 5. The remaining mechanical components
+of the pumpjack model.*
+
+*Photographs by Brian Booker, 2026.*
+
+
 When I originally decided to create a 3D-printed pumpjack, I wanted to represent one of the most recognizable pieces of equipment in the petroleum industry. However, my model suffered some damage, which led me to reconsider the direction of my project.
 
 Looking at the model, you can still recognize the walking beam, support structure and mechanical components. However, several pieces are damaged or disconnected. Rather than representing a functioning machine, the object now represents petroleum infrastructure that has reached the end of its operational life.
