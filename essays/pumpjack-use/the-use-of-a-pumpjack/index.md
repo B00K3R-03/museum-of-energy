@@ -79,4 +79,4 @@ Understanding the pumpjack helps explain not only how petroleum reaches the surf
 
 - Beckwith, Robin. [Legends of Artificial Lift, Part 3](https://jpt.spe.org/legends-artificial-lift-part-3-history). Journal of Petroleum Technology, 2014.
 
-
+- Sanjack Group. [Troubles of Conventional Pumping Units](https://sanjackgroup.com/troubles-of-conventional-pumping-units/).
