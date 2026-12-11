@@ -1,3 +1,4 @@
+---
 title: "When the Oil Stops Flowing"
 layout: base
 author: Brian Booker
@@ -32,4 +33,3 @@ This exhibit explores the history of pumpjacks, their importance to petroleum pr
 ![Pumpjack model](IMG_0047.jpeg)
 
 [Read Essay 3](./when-the-oil-stops-flowing/)
-
