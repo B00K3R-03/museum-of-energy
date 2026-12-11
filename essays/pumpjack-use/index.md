@@ -1,9 +1,9 @@
 ---
-title: "When the Oil Stops Flowing"
+title: "Oil of Ages, Its legacy Remains"
 layout: base
 author: Brian Booker
 header-image: OIP.webp
-header-title: "When the Oil Stops Flowing"
+header-title: "Oil of Ages, Its legacy Remains"
 header-subtitle: "The History and Legacy of Pumpjacks"
 header-tier: banner
 thumbnail: OIP.webp
