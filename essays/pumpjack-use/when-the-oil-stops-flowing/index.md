@@ -3,12 +3,12 @@ title: "When the Oil Stops Flowing"
 layout: base
 author: Brian Booker
 date: 2026-12-11
-header-image: ../IMG_0047.jpeg
+header-image: ../IMG_0053.jpeg
 header-title: "When the Oil Stops Flowing"
 header-subtitle: "The Forgotten Legacy of Abandoned Pumpjacks"
 header-tier: banner
 header-position: center
-thumbnail: ../IMG_0047.jpeg
+thumbnail: ../IMG_0053.jpeg
 summary: "Exploring abandoned petroleum infrastructure through a damaged 3D-printed pumpjack model."
 medium: 3D-printed model
 object-date: 2026
