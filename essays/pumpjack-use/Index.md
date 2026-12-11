@@ -1,4 +1,4 @@
--title: "When the Oil Stops Flowing"
+title: "When the Oil Stops Flowing"
 layout: base
 author: Brian Booker
 header-image: OIP.webp
