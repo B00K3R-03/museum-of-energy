@@ -55,6 +55,16 @@ Petroleum became essential to transportation, manufacturing, and economic develo
 
 Communities built around petroleum extraction benefited from employment and industrial investment, but their economic stability also became dependent on the success of the oil industry.
 
+Timothy Mitchell's Carbon Democracy provides an interesting
+perspective on the relationship between petroleum production
+and political power. Mitchell examines how the production and
+distribution of fossil fuels helped shape modern economies
+and political institutions. The pumpjack represents a small
+but important part of this larger system. Its development
+allowed petroleum companies to maintain production and
+support an economy that was becoming increasingly dependent
+on fossil fuels.[^mitchell]
+
 ## Environmental Consequences
 
 While pumpjacks have contributed to energy production, they are also connected to the environmental consequences of petroleum extraction. Oil production can disturb landscapes, create risks of spills, and generate contaminated water.
@@ -105,6 +115,16 @@ Jane Bennett’s talk of assemblages is also helpful here. A pumpjack is not an 
 What I find particularly interesting about abandoned pumpjacks is how they represent the limits of industrial development. Technologies that were once seen as necessary for economic progress can be environmental and financial responsibilities later on.
 
 As society looks for alternative energy resources I think we need to ask what happens to the infrastructure left behind by previous energy systems. The abandoned pumpjack is not only history of petroleum production but responsibility that society has to deal with its consequences.
+
+Michael Watts's Curse of the Black Gold provides an
+interesting comparison through his examination of petroleum
+production in Nigeria's Niger Delta. Watts discusses how
+petroleum wealth can exist alongside poverty, environmental
+degradation and political inequality. Although Nigeria and
+New Mexico have different historical and political
+circumstances, both raise questions about who benefits
+from petroleum production and who becomes responsible
+for its consequences.[^watts]
 
 
 -—-
@@ -168,6 +188,19 @@ New Mexico has regulations requiring the proper plugging and abandonment of oil 
 
 Personally, I think petroleum companies should be held financially responsible for the entire operational lifespan of their wells, including their eventual closure. The economic benefits of producing energy should not come at the expense of leaving future generations responsible for cleaning up abandoned infrastructure.
 
+Benjamin Siegel's discussion of the Green Revolution in
+India also provides an interesting comparison. Siegel
+examines how technological development and increased
+agricultural productivity could be prioritized over
+social equality. Although his reading focuses on
+agriculture rather than petroleum, I think it raises
+a similar question about industrial development.
+Increasing production does not necessarily mean that
+everyone benefits equally. In New Mexico, petroleum
+production generates economic opportunities, but the
+costs of abandoned infrastructure can become a public
+responsibility.[^siegel]
+
 My 3D-Printed Object
 
 
@@ -218,3 +251,27 @@ Bibliography
 [4] New Mexico Energy, Minerals and Natural Resources Department. “Orphan Well Plugging Program Update.” December 2023. https://www.nmlegis.gov/handouts/RHMC%20120123%20Item%202%20EMNRD%20OCD%20-%20Orphan%20Well%20%26%20Financial%20Assurance.pdf
 
 [5] New Mexico Administrative Code. Title 19, Chapter 15, Part 25. “Plugging and Abandonment of Wells.” https://www.srca.nm.gov/parts/title19/19.015.0025.html
+
+## Assigned Course Readings
+
+[^mitchell]: Mitchell, Timothy. "Fuel Economy."
+In *Carbon Democracy: Political Power in the Age
+of Oil*. Verso, 2011.
+
+[^watts]: Watts, Michael. *Curse of the Black Gold*.
+Assigned course reading on petroleum production
+in the Niger Delta.
+
+[^bennett]: Bennett, Jane. "The Agency of Assemblages
+and the North American Blackout." *Public Culture*
+17, no. 3 (2005): 445–465.
+
+[^pritchard]: Pritchard, Sara B. "An Envirotechnical
+Disaster: Nature, Technology, and Politics at
+Fukushima." *Environmental History* 17,
+no. 2 (2012): 219–243.
+
+[^siegel]: Siegel, Benjamin Robert. "The Ideological
+Origins of the Green Revolution." In *Hungry Nation:
+Food, Famine, and the Making of Modern India*,
+183–219. Cambridge University Press, 2018.
