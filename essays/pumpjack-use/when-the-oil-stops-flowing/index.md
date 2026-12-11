@@ -127,6 +127,8 @@ To me, the abandoned pumpjack represents both human ingenuity and the responsibi
 
 ## Bibliography
 
+- Sanjack Group. [Troubles of Conventional Pumping Units](https://sanjackgroup.com/troubles-of-conventional-pumping-units/).
+
 [^history]: American Oil & Gas Historical Society. [All Pumped Up: Oilfield Technology](https://aoghs.org/technology/oil-well-pump/).
 
 [^usgs]: United States Geological Survey. [Energy Waste Science](https://www.usgs.gov/programs/energy-resources-program/science/energy-waste-science-0).
