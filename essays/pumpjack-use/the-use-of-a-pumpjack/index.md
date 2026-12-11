@@ -74,6 +74,7 @@ Understanding the pumpjack helps explain not only how petroleum reaches the surf
 
 [^2]: University of Calgary. 
 [Pump Jack](https://www.energyeducation.ca/encyclopedia/Pump_jack). Energy Education.
+[^mitchell]: Mitchell, Timothy. "Fuel Economy." In *Carbon Democracy: Political Power in the Age of Oil*. Verso, 2011.
 
 - Gerali, Francesco. [Pump Jacks](https://ethw.org/Pump_Jacks). Engineering and Technology History Wiki, 2019.
 
