@@ -26,7 +26,8 @@ Early pumping systems used wooden beams and mechanical equipment adapted from wa
 
 ## How Pumpjacks Work
 
-![A petroleum pumpjack](./OIP.webp)
+![Petroleum pumpjack](../OIP.webp)
+
 
 The basic purpose of a pumpjack is to bring oil to the surface when underground pressure is no longer sufficient. This process is known as **artificial lift**.
 
